@@ -1,5 +1,5 @@
 "use client";
-
+import { useEffect, useState } from "react";
 import React, { useState, useMemo } from "react";
 import {
   ShoppingBag,
@@ -17,6 +17,11 @@ import {
   Globe,
   RotateCcw,
 } from "lucide-react";
+
+const [year, setYear] = useState(2027);
+    useEffect(() => {
+      setYear(new Date().getFullYear());
+                    }, []);
 
 /**
  * ============================================================================
@@ -493,7 +498,7 @@ export default function NovaStorePage() {
             </span>
           </div>
           <p>
-            © {new Date().getFullYear()} {STORE_CONFIG.brandName}. All rights reserved.
+              © {year} {STORE_CONFIG.brandName}. All rights reserved.
           </p>
         </div>
       </footer>
