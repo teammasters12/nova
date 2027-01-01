@@ -47,9 +47,9 @@ const PRODUCTS = [
       "Black and white colored t-shirt with a printed nova logo on the back and the front",
     sizes: ["S", "M", "L", "XL"],
     images: [
-      "drop001w.png",
-      "drop001b.png",
-      "drop001wb.png",
+      "app/drop001w.png",
+      "app/drop001b.png",
+      "app/drop001wb.png",
     ],
   },
   {
