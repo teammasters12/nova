@@ -24,7 +24,7 @@ import {
  */
 const STORE_CONFIG = {
   brandName: "NOVA",
-  whatsappNumber: "94770000000", // Replace with your WhatsApp number (country code + number, no + or spaces)
+  whatsappNumber: "94785151171", // Replace with your WhatsApp number (country code + number, no + or spaces)
   currency: "LKR ",
   tagline: "CURATED DROPS. ELEVATED BASICS.",
   announcement: "FREE ISLANDWIDE DELIVERY ON ORDERS OVER LKR 15,000",
@@ -39,17 +39,17 @@ const STORE_CONFIG = {
 const PRODUCTS = [
   {
     id: "nova-001",
-    name: "Oversized Boxy Hoodie",
-    category: "Hoodies",
-    price: 6500,
+    name: "NOVA T-Shirt",
+    category: "T-Shirts",
+    price: 1990,
     badge: "NEW DROP",
     description:
-      "Heavyweight 420gsm cotton fleece hoodie with dropped shoulders, boxy silhouette, and double-layered hood.",
+      "Black and white colored t-shirt with a printed nova logo on the back and the front",
     sizes: ["S", "M", "L", "XL"],
     images: [
-      "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=80",
-      "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=900&q=80",
-      "https://images.unsplash.com/photo-1578768079052-aa76e52ff62e?auto=format&fit=crop&w=900&q=80",
+      "drop001w.png",
+      "drop001b.png",
+      "drop001wb.png",
     ],
   },
   {
