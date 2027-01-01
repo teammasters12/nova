@@ -17,11 +17,6 @@ import {
   RotateCcw,
 } from "lucide-react";
 
-const [year, setYear] = useState(2027);
-    useEffect(() => {
-      setYear(new Date().getFullYear());
-                    }, []);
-
 /**
  * ============================================================================
  * 1. STORE CONFIGURATION (Customize your WhatsApp number & branding here)
@@ -127,6 +122,10 @@ function NovaLogo({ className = "w-7 h-7" }) {
 }
 
 export default function NovaStorePage() {
+  const [year, setYear] = useState(2027);
+    useEffect(() => {
+      setYear(new Date().getFullYear());
+    }, []);
   const [selectedCategory, setSelectedCategory] = useState("All");
   const [searchQuery, setSearchQuery] = useState("");
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
